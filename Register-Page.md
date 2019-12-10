@@ -1,1 +1,1 @@
-register page
+The register page is for users who currently don't have an account but want one. To become member, type in basic information like name, username, password, gender etc. If all the information user provided are valid, it will create an account for them and the information goes into our database.
