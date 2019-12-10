@@ -1,1 +1,1 @@
-profile page
+The profile page is a collected view of all the information a registered user may have. It contains all the basic information like gender, name, or email address. It also contains the user's friend list, the reviews he or she posted and the game list.
