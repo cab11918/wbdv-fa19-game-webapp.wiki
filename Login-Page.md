@@ -1,1 +1,1 @@
-login page
+The login page contains a login box for user to type in their username and password. If they all matches correctly, the user will be navigated to the landing page that contains the corresponding information for that user. If the user don't have an account, he or she can simply click "don't have an account?" and it will navigates to the registration page where user type in their information and become a registered user.
