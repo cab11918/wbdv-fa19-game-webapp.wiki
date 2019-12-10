@@ -1,1 +1,1 @@
-landing page
+The landing page contains some quick information for either anonymous users or signed in users. There's a collage for featured games and If the user signed in, there will also be a collage for his or her favorite. Buttons for functionalities such as profile and game searching were also embedded there. 
